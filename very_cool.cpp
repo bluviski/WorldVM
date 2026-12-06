@@ -1,5 +1,6 @@
 #include "very_cool.hpp"
 
 int cool_func(){
-    return 10;
+    int abcdefg = 10;
+    return abcdefg;
 }
